@@ -1,6 +1,6 @@
 # Edge Functions · Ferramenta de Consultoria
 
-Correm no Supabase do CRM (projeto `mswlrjbewqxfuiqblduh`), sobre as tabelas `cons_*`
+Correm no TEU projeto Supabase, sobre as tabelas `cons_*`
 criadas em `supabase/migrations/20260720120000_consultoria_schema.sql`.
 
 **Todas nascem com autenticação.** Cada função começa por `requireGestora(req, corsHeaders)`.
@@ -99,7 +99,7 @@ Devolve `{ ok, plan_id, version, resumo, tasks_count }`.
 Definir os segredos:
 
 ```bash
-supabase secrets set ANTHROPIC_API_KEY=sk-ant-... APIFY_TOKEN=apify_api_... --project-ref mswlrjbewqxfuiqblduh
+supabase secrets set ANTHROPIC_API_KEY=sk-ant-... APIFY_TOKEN=apify_api_... --project-ref <o-teu-project-ref>
 ```
 
 ## Deploy
@@ -107,9 +107,9 @@ supabase secrets set ANTHROPIC_API_KEY=sk-ant-... APIFY_TOKEN=apify_api_... --pr
 ```bash
 cd ~/consultoria-app
 
-supabase functions deploy analisar-perfil --project-ref mswlrjbewqxfuiqblduh
-supabase functions deploy sugerir-temas   --project-ref mswlrjbewqxfuiqblduh
-supabase functions deploy gerar-plano     --project-ref mswlrjbewqxfuiqblduh
+supabase functions deploy analisar-perfil --project-ref <o-teu-project-ref>
+supabase functions deploy sugerir-temas   --project-ref <o-teu-project-ref>
+supabase functions deploy gerar-plano     --project-ref <o-teu-project-ref>
 ```
 
 `analisar-perfil` pode demorar alguns minutos (o Apify corre de forma síncrona), por isso o

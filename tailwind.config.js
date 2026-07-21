@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Identidade visual @isabeldigitall.pt
+        // Identidade visual — troca as cores pela TUA marca
         noite: "#0E1136",
         pink: "#E91E8B",
         cereja: "#C72151",
